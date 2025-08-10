@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clothing Size Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <h1>Clothing Size Converter</h1>
+
+    <div class="input-group">
+      <label for="gender">Select Gender:</label>
+      <select id="gender">
+        <option value="women">Women</option>
+        <option value="men">Men</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <label for="unit">Measurement Unit:</label>
+      <select id="unit">
+        <option value="cm">Centimeters</option>
+        <option value="in">Inches</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <label for="chest">Chest:</label>
+      <input type="number" id="chest" placeholder="Enter chest measurement">
+    </div>
+
+    <div class="input-group">
+      <label for="waist">Waist:</label>
+      <input type="number" id="waist" placeholder="Enter waist measurement">
+    </div>
+
+    <div class="input-group" id="hips-group">
+      <label for="hips">Hips:</label>
+      <input type="number" id="hips" placeholder="Enter hips measurement">
+    </div>
+
+    <button onclick="convertSize()">Convert Size</button>
+
+    <div class="result" id="output" style="display:none;"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
